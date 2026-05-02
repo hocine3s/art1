@@ -1,0 +1,12 @@
+name = "lartelier-oran"
+pages_build_output_dir = ".next"
+
+[vars]
+NODE_VERSION = "20"
+
+[[kv_namespaces]]
+binding = "SESSION_CACHE"
+id = "xxxx_your_kv_id_xxxx"
+
+[placement]
+mode = "smart"
